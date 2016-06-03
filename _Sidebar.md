@@ -1,6 +1,4 @@
-[[Home]]
-
-    **eeeee
-    **[[Homex]]
+    **eeeee**
+    **[[Home]]**
 ![](https://raw.githubusercontent.com/wiki/libgdx/libgdx/images/sprite-animation1.png)
 https://raw.githubusercontent.com/wiki/libgdx/libgdx/images/sprite-animation1.png
